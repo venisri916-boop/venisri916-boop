@@ -1,16 +1,29 @@
-## Hi there 👋
+Hi there 👋 I'm Venisri!
 
-<!--
-**venisri916-boop/venisri916-boop** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Electronics and Communication Engineering Student
 
-Here are some ideas to get you started:
+💡 Interested in Embedded Systems
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔌 Exploring IoT and PCB Design
+
+💻 Skills
+
+- C
+- C++
+- Python
+
+🚀 Projects
+
+- Smart Home Automation
+- IoT Based Monitoring System
+- Arduino Based Projects
+
+📚 Currently Learning
+
+- 8051 Microcontroller
+- Embedded C
+- PCB Design
+
+🌱 My Goal
+
+To become a skilled Electronics and Embedded Systems Engineer.
